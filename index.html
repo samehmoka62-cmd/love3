@@ -4,10 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>سامح ❤️ بسبوستي</title>
-  <meta name="claude:search" content="Arabic romantic keepsake page behind a password screen, with live love counters, a memories gallery and music. Dark crimson and gold look with floating hearts." />
 
   <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
 
   <!-- Google Fonts (Cairo & Amiri) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -430,7 +429,7 @@
       <div class="text-center mb-10">
         <h2 class="text-3xl sm:text-4xl font-extrabold text-amber-300 mb-2">ألبوم ذكرياتنا الحلوة</h2>
         <p class="text-rose-100/85 text-sm sm:text-base">
-          اضغط على أي إطار صورة عشان تضيف صورتكم الحقيقية من موبايلك أو الكمبيوتر وتظهر فوراً 📸
+          اضغطي على أي صورة عشان تكبّريها 📸
         </p>
       </div>
 
@@ -746,6 +745,23 @@
         };
         reader.readAsDataURL(file);
       });
+
+      // تحميل الصورة الدايمة من نفس مكان index.html (الأسماء زي ما اترفعت على GitHub)
+      const photoFiles = {
+        1: '1.jpg.JPG',
+        2: '2.jpg.JPEG',
+        3: '3.jpg.jpg',
+        4: '4.jpg.PNG',
+        5: '5.jpg.jpg',
+        6: '6.jpg.JPG',
+        7: '7.jpg.heic',
+        8: '8.jpg.heic'
+      };
+      imgEl.onload = () => {
+        imgEl.classList.remove('hidden');
+        placeholder.classList.add('hidden');
+      };
+      imgEl.src = photoFiles[mem.num];
 
       galleryGrid.appendChild(card);
     });
