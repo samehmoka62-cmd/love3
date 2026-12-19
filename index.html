@@ -363,7 +363,7 @@
 
         </div>
 
-        <audio id="local-audio" class="hidden" loop preload="auto" src="song.mp3"></audio>
+        <audio id="local-audio" class="hidden" loop preload="auto" src="song.mp3.mp3"></audio>
         <p id="audio-status" class="mt-3 text-xs text-rose-200/80 text-center sm:text-right"></p>
       </div>
     </section>
@@ -595,7 +595,7 @@
     }
 
     localAudio.addEventListener('error', () => {
-      audioStatus.textContent = 'ملف الأغنية (song.mp3) مش موجود على الموقع';
+      audioStatus.textContent = 'ملف الأغنية مش موجود على الموقع';
     });
 
     toggleBtn.addEventListener('click', () => {
